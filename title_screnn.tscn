@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cv2v3g8j8ysyc"]
+
+[ext_resource type="Script" uid="uid://cskwcefvdmfod" path="res://title_screnn.gd" id="1_8guq7"]
+[ext_resource type="Theme" uid="uid://ct01lv5ksaj4p" path="res://titlescrenn.tres" id="2_u4hf6"]
+
+[node name="titleScrenn" type="Control" unique_id=1702083279]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_right = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8guq7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=454299116]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.545
+offset_bottom = 0.9000244
+
+[node name="Label" type="Label" parent="." unique_id=344000671]
+layout_mode = 0
+offset_left = 476.0
+offset_top = 6.0
+offset_right = 1288.0
+offset_bottom = 184.0
+theme = ExtResource("2_u4hf6")
+theme_override_colors/font_color = Color(0.80400735, 0, 0.14469647, 1)
+text = "OLA MUNDO"
+
+[node name="Button" type="Button" parent="." unique_id=2019874857]
+layout_mode = 0
+offset_left = 690.0
+offset_top = 437.0
+offset_right = 1033.0
+offset_bottom = 623.0
+theme = ExtResource("2_u4hf6")
+text = "SAIR"
